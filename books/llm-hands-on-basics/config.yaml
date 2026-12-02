@@ -1,0 +1,12 @@
+title: "0から手を動かして学ぶLLMの仕組み（基礎編）"
+summary: |
+  ChatGPT や Claude を「使う」側から一歩進んで、中で何が起きているのかを知るための入門書です。
+  次の1語を数えて当てる小さなモデルから始めて、勾配降下・自作の自動微分・埋め込み・アテンションと
+  部品を一つずつ Python で組み、最後に文字単位の小さな GPT を自分のマシンで学習させます。
+  数式は必要な分だけ、すべて手元で動くコードで確かめながら進みます。
+topics: ["llm", "python", "機械学習", "transformer", "初心者"]
+published: false
+price: 0
+chapters:
+  - 00-introduction
+  - 01-next-token
