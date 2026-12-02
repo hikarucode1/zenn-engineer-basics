@@ -3,7 +3,7 @@ title: "バイト先の塾のシフト管理を Web アプリにした ― 講�
 emoji: "🗓️"
 type: "tech"
 topics: ["nextjs", "supabase", "個人開発", "typescript", "webpush"]
-published: false
+published: true
 ---
 
 ## TL;DR
