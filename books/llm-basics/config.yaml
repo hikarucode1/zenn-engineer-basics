@@ -5,7 +5,7 @@ summary: |
   「次の1語を当てる」という出発点から、ニューラルネットワーク・学習・埋め込み・アテンションを順に図と例で確かめ、
   最後に「Claude が答えを出すまで」を自分の言葉で説明できるところを目指します。
 topics: ["llm", "ai", "機械学習", "transformer", "初心者"]
-published: false
+published: true
 price: 0
 chapters:
   - 00-introduction

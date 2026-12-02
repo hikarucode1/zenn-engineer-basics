@@ -145,5 +145,5 @@ Claude に「今日はいい天気なので」と送ると、続きの文章が�
 
 ## もっと知りたい人へ
 
-- 3Blue1Brown「Large Language Models explained briefly」（約8分、英語。YouTube の自動翻訳字幕で日本語にできます）：LLM が次の1語を予測する様子を、アニメーションで見られます。
-- 岡野原大輔『大規模言語モデルは新たな知能か』（岩波科学ライブラリー）：LLM がなぜうまくいくのかを、数式なしで説明した短い本です。
+- 3Blue1Brown「[Large Language Models explained briefly](https://3blue1brown.com/lessons/mini-llm)」（約8分、英語。YouTube の自動翻訳字幕で日本語にできます）：LLM が次の1語を予測する様子を、アニメーションで見られます。
+- 岡野原大輔『大規模言語モデルは新たな知能か —— ChatGPTが変えた世界』（岩波科学ライブラリー）：LLM がなぜうまくいくのかを、数式なしで説明した短い本です。
